@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BehaviorBridge — Privacy Policy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; max-width: 680px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1a1a1a; }
+  h1 { font-size: 1.6em; }
+  .updated { color: #666; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — BehaviorBridge</h1>
+<p class="updated">Last updated: December 9, 2026</p>
+
+<p>BehaviorBridge is a shared incident log: it lets a small group of people you choose — for example a parent, a teacher, and a therapist — record what happened before, during, and after a behavioral incident for one person they're all helping to support, so everyone sees the same up-to-date picture. This policy describes what we collect, from whom, and why.</p>
+
+<h2>Signing in is required</h2>
+<p>Unlike apps where sign-in is optional, BehaviorBridge requires signing in with your Google account before you can use it. This is because every entry has to sync to everyone else who shares access to the same log, including a home screen widget that can log a timestamp with no app screen open at all — that only works if the app already has a durable, revocable way to know who you are.</p>
+
+<h2>What we store</h2>
+<table style="border-collapse: collapse; width: 100%;">
+<tr><th align="left" style="border-bottom:1px solid #ccc; padding:4px 8px 4px 0;">Data</th><th align="left" style="border-bottom:1px solid #ccc; padding:4px 8px;">Why</th><th align="left" style="border-bottom:1px solid #ccc; padding:4px 0;">Shared?</th></tr>
+<tr><td style="padding:4px 8px 4px 0;">Your Google account's email address and account ID</td><td style="padding:4px 8px;">Identifies you when you sign in, and controls which logs you're allowed to view or add entries to</td><td style="padding:4px 0;">Visible to others you share a log with, as the author of each entry you add</td></tr>
+<tr><td style="padding:4px 8px 4px 0;">A label for the person being tracked, chosen by whoever creates the log (e.g. a first name or initials)</td><td style="padding:4px 8px;">Lets everyone sharing the log identify which person it's about</td><td style="padding:4px 0;">Visible to everyone with access to that log</td></tr>
+<tr><td style="padding:4px 8px 4px 0;">The list of email addresses given access to a log</td><td style="padding:4px 8px;">Controls who can read and add entries; removing an email revokes that person's access</td><td style="padding:4px 0;">Visible to everyone with access to that log</td></tr>
+<tr><td style="padding:4px 8px 4px 0;">Logged entries — date/time, what happened before, the behavior observed and how long it lasted, and what happened after</td><td style="padding:4px 8px;">The core record the app exists to keep</td><td style="padding:4px 0;">Visible to everyone with access to that log; never to anyone else</td></tr>
+<tr><td style="padding:4px 8px 4px 0;">Free-text narrative you type or speak into Quick Capture</td><td style="padding:4px 8px;">Sent to Anthropic's Claude API to draft the four fields above for your review before anything is saved — nothing is saved from this step unless you confirm it</td><td style="padding:4px 0;">Sent to Anthropic to process this one request, under their own privacy terms; we don't send your name or any other identifier along with it</td></tr>
+</table>
+
+<p>This app is built for logging another person's behavior — the person a log is about does not sign in, is not asked for consent through the app, and may be a child. Entries are entered entirely at the discretion of the adults (parent, teacher, therapist, or similar) who you've given access to that log, acting under whatever authority they already have to do so outside the app. We don't verify that authority ourselves.</p>
+
+<h2>Sharing</h2>
+<p>A log's entries and membership list are visible only to the specific Google accounts added to it. We don't sell or share this data with anyone else, and we don't show ads. Basic operational diagnostics (request timing and success/failure, not the content of what you log) are recorded through Azure Application Insights to help us keep the service running reliably.</p>
+
+<h2>Permissions</h2>
+<p>BehaviorBridge requests Internet access (to sync entries and reach the AI parsing feature) and notification access (for the home screen widget). It requests no location, contacts, camera, or microphone access — voice entry uses your keyboard's own built-in dictation, which we never see as audio.</p>
+
+<h2 id="requesting-deletion-of-your-data">Requesting deletion of your data</h2>
+<p>There's no self-service deletion flow yet. To request deletion of a log, your account's access to it, or your account record entirely, email <a href="mailto:mikitad@gmail.com">mikitad@gmail.com</a> from the Google account in question (or tell us which log and which email address) and we'll delete the matching data within a few days.</p>
+
+<h2>Children's privacy</h2>
+<p>BehaviorBridge is not directed at children as users — anyone signing in needs a Google account capable of using Credential Manager's Sign in with Google. As described above, the entries themselves often concern a child's behavior, but that data is entered by the adults who have access to a log, not by the child, and the child does not use the app or sign in.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, an updated version will be published at this same address with a new "Last updated" date above.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or the app: <a href="mailto:mikitad@gmail.com">mikitad@gmail.com</a>.</p>
+</body>
+</html>
